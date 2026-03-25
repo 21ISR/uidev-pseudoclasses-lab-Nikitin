@@ -6,3 +6,42 @@ body {
     gap: 20px;
     margin-top: 50px;
 }
+button{
+    color: white;
+    background-color: rgb(38, 162, 207);
+    border: 0px;
+}
+button:hover {
+    background-color: #2a8dcf ;
+
+}
+button:active{
+    background-color: #005cb1 ;
+}
+input[type="text"]:focus {
+    border:2px solid #2b95db;
+    outline:none;
+}
+input:disabled {
+    background: #bbbbbb;
+    color: #898989;
+    cursor: not-allowed;
+}
+a{
+    color: skyblue;
+    text-decoration: none;
+}
+a:visited{
+    color: green;
+    text-decoration: none;
+}
+li:nth-child(odd) {
+    background-color:darkviolet;
+}
+li:nth-child(even) {
+    background-color: blue;
+}
+input[type="checkbox"]:checked+label{
+    color: green;
+    font-size: 20px;
+}
